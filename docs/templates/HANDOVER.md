@@ -2,7 +2,7 @@
 
 *Template. Copy to docs/HANDOVER.md. Each section exists because leaving it out causes a specific problem in the next chat (noted in italics). Delete the italic notes in the real file.*
 
-Read this first in a new chat, together with CLAUDE.md and docs/GAMEPLAN.md.
+Read this first in a new chat, together with CLAUDE.md and docs/GAMEPLAN.md, then docs/NEW-SESSION.md (the last handover's suggested cuts and ideas, not yet approved).
 
 ## 0. RIGHT NOW: [what's happening this moment]
 - What the user is doing and the exact steps they were asked to do
